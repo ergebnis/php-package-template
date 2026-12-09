@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ad125176901bc55405e6f3c3d1be19a8",
+    "content-hash": "5078bc1c8f9e0e46e21949ea567190dc",
     "packages": [],
     "packages-dev": [
         {
@@ -2895,28 +2895,28 @@
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.6",
+            "version": "2.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099"
+                "reference": "7d08a1a33175e0e57fa5e0aceb09d1b4badb69db"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099",
-                "reference": "80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/7d08a1a33175e0e57fa5e0aceb09d1b4badb69db",
+                "reference": "7d08a1a33175e0e57fa5e0aceb09d1b4badb69db",
                 "shasum": ""
             },
             "require": {
                 "phar-io/version": "^3.2",
                 "php": "^7.4 || ^8.0",
-                "phpstan/phpstan": "^2.3.6"
+                "phpstan/phpstan": "^2.4.0"
             },
             "conflict": {
                 "phpunit/phpunit": "<7.0"
             },
             "require-dev": {
-                "nikic/php-parser": "^5",
+                "nikic/php-parser": "^5.9",
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
                 "phpstan/phpstan-strict-rules": "^2.0",
@@ -2947,9 +2947,9 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.6"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.10"
             },
-            "time": "2026-12-01T08:02:02+00:00"
+            "time": "2026-12-08T10:07:50+00:00"
         },
         {
             "name": "phpstan/phpstan-strict-rules",
