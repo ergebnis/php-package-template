@@ -32,6 +32,9 @@
         <bootstrap class="Ergebnis\PHPUnit\SlowTestDetector\Extension"/>
         <bootstrap class="Ergebnis\PHPUnit\AgentReporter\Extension"/>
     </extensions>
+    <php>
+        <ini name="memory_limit" value="512M"/>
+    </php>
     <source>
         <include>
             <directory suffix=".php">../../src/</directory>
