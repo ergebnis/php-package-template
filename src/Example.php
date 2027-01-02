@@ -13,9 +13,9 @@ declare(strict_types=1);
 
 namespace Ergebnis\Package;
 
-final class Example
+final readonly class Example
 {
-    private function __construct(private readonly string $value)
+    private function __construct(private string $value)
     {
     }
 
