@@ -24,7 +24,7 @@ $license = License\Type\MIT::markdown(
 
 $license->save();
 
-$ruleSet = PhpCsFixer\Config\RuleSet\Php81::create()->withHeader($license->header());
+$ruleSet = PhpCsFixer\Config\RuleSet\Php82::create()->withHeader($license->header());
 
 $finder = Finder::create()
     ->exclude([
