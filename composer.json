@@ -27,7 +27,7 @@
     "ergebnis/phpstan-rules": "^2.21.0",
     "ergebnis/phpunit-agent-reporter": "^1.8.1",
     "ergebnis/phpunit-slow-test-detector": "^2.29.0",
-    "ergebnis/rector-config": "~0.10.0",
+    "ergebnis/rector-config": "~0.10.1",
     "fakerphp/faker": "^1.24.1",
     "infection/infection": "~0.29.8",
     "phpstan/extension-installer": "^1.4.4",
