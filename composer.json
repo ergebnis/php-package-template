@@ -24,7 +24,7 @@
     "ergebnis/data-provider": "^3.9.0",
     "ergebnis/license": "^2.11.0",
     "ergebnis/php-cs-fixer-config": "^7.0.0",
-    "ergebnis/phpstan-rules": "^2.21.0",
+    "ergebnis/phpstan-rules": "^2.22.0",
     "ergebnis/phpunit-agent-reporter": "^1.8.1",
     "ergebnis/phpunit-slow-test-detector": "^2.29.0",
     "ergebnis/rector-config": "~0.10.1",
