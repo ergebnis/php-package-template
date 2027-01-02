@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 use Ergebnis\Rector;
 
-$ruleSet = Rector\Config\RuleSet\Php81::create()->withRules(Rector\Config\Rules::fromArray([
+$ruleSet = Rector\Config\RuleSet\Php82::create()->withRules(Rector\Config\Rules::fromArray([
     Rector\Rules\Files\ReferenceNamespacedSymbolsRelativeToNamespacePrefixRector::class => [
         'discoverNamespacePrefixes' => true,
         'parentNamespacePrefixes' => [
